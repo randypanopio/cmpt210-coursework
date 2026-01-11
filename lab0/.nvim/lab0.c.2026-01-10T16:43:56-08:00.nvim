@@ -1,0 +1,2 @@
+#include <stdio.h>docker start -ai cmpt201
+int main() { printf("hello cmpt 201, wish me luck"); }
